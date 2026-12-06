@@ -1,0 +1,20 @@
+# Directorios locales de Terraform (pesados, los descarga terraform init)
+**/.terraform/*
+**/.terraform/
+
+# Ficheros de estado (pueden contener datos sensibles e IDs internos)
+*.tfstate
+*.tfstate.*
+
+# Variables locales con datos personales (tu IP pública)
+*.tfvars
+!*.tfvars.example
+
+# Archivos de crash o planes guardados
+crash.log
+crash.*.log
+*.tfplan
+
+# Claves SSH privadas
+*.pem
+*.ppk
